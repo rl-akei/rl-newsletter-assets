@@ -37,15 +37,15 @@
   </div>
   <h1>Merci, c'est <span>noté</span>.</h1>
   <div class="vote" id="vote" hidden><span class="point"></span><span>Ton vote&nbsp;: <strong id="choix"></strong></span></div>
-  <p>En 2027, je veux créer plus de contenu vidéo. Ton avis m'aide à choisir les sujets.</p>
-  <p>Un autre sujet te tente aussi&nbsp;? Reviens au mail et clique dessus, chaque clic compte.</p>
+  <p>En 2027, je veux créer plus de contenu vidéo. Le choix qui gagne sera ma première vidéo de 2027.</p>
+  <p>Un autre format te tente aussi&nbsp;? Reviens au mail et clique dessus, chaque clic compte.</p>
   <p class="doux">Tu veux m'en dire plus, en positif ou en négatif&nbsp;? Réponds simplement au mail.</p>
   <a class="bouton" href="https://youtu.be/5CEcmduAYjA">Regarder la vidéo (12 min)&nbsp;&rarr;</a>
   <div class="signe">Sylvain</div>
 </main>
 <script>
-  var CHOIX = { perso: "Contenu personnel", ia: "Plus d'IA", workflows: "Plus de workflows",
-                outils: "Review d'outils", process: "Process et théorie", histoires: "Histoire racontée" };
+  var CHOIX = { coulisses: "Mes coulisses", workflow: "Un workflow construit pas à pas", outil: "Un outil testé pour toi",
+                "cas-client": "Un cas client raconté", methode: "La méthode derrière", actu: "L'actu IA décryptée" };
   try {
     var c = new URLSearchParams(location.search).get("choix");
     if (c && CHOIX[c]) { document.getElementById("choix").textContent = CHOIX[c]; document.getElementById("vote").hidden = false; }
