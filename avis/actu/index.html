@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Merci · Rama Logic</title>
+<style>
+  @font-face { font-family:"Clash Grotesk"; src:url("../../marque/polices/clash-grotesk-400.woff2") format("woff2"); font-weight:400; font-display:swap; }
+  @font-face { font-family:"Clash Grotesk"; src:url("../../marque/polices/clash-grotesk-500.woff2") format("woff2"); font-weight:500; font-display:swap; }
+  @font-face { font-family:"Clash Grotesk"; src:url("../../marque/polices/clash-grotesk-600.woff2") format("woff2"); font-weight:600; font-display:swap; }
+  @font-face { font-family:"JetBrains Mono"; src:url("../../marque/polices/jetbrains-mono-500.woff2") format("woff2"); font-weight:500; font-display:swap; }
+  :root { --ink:#0D1A14; --cream:#FFFCF7; --mindaro:#DFE971; --flame:#F76420; --doux:#B4C6BE; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--ink); color:var(--cream); }
+  body { font-family:"Clash Grotesk", system-ui, -apple-system, sans-serif; -webkit-font-smoothing:antialiased; font-variant-ligatures:none; min-height:100vh; }
+  main { max-width:600px; margin:0 auto; padding:40px 24px 64px; }
+  .haut { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+  .haut img { width:113px; height:48px; display:block; }
+  .mono { font-family:"JetBrains Mono", ui-monospace, monospace; font-weight:500; font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:var(--doux); line-height:1.4; text-align:right; }
+  h1 { margin:56px 0 0; font-weight:600; font-size:clamp(40px, 10vw, 56px); line-height:1.02; letter-spacing:-0.02em; }
+  h1 span { color:var(--flame); }
+  .vote { margin:28px 0 0; display:inline-flex; align-items:center; gap:12px; padding:12px 18px; border:1px solid rgb(255 252 247 / 0.25); border-radius:9999px; font-size:18px; }
+  .vote .point { width:10px; height:10px; border-radius:2px; background:var(--mindaro); flex:none; }
+  p { font-size:18px; line-height:1.6; margin:24px 0 0; }
+  p.doux { color:var(--doux); font-size:16px; }
+  a.bouton { display:inline-block; margin-top:32px; padding:16px 28px; background:var(--mindaro); color:var(--ink); border-radius:9999px; text-decoration:none; font-weight:500; font-size:16px; }
+  a.bouton:focus-visible { outline:2px solid var(--cream); outline-offset:3px; }
+  .signe { margin-top:40px; font-size:18px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="haut">
+    <img src="../../marque/rama-logic_bloc_clair.png" alt="Rama Logic">
+    <div class="mono">Notion &amp; Beyond<br>Édition N°&nbsp;20</div>
+  </div>
+  <h1>Merci, c'est <span>noté</span>.</h1>
+  <div class="vote" id="vote"><span class="point"></span><span>Ton vote&nbsp;: <strong id="choix">L&#x27;actu IA décryptée</strong></span></div>
+  <p>En 2027, je veux créer plus de contenu vidéo. Le choix qui gagne sera ma première vidéo de 2027.</p>
+  <p>Un autre format te tente aussi&nbsp;? Reviens au mail et clique dessus, chaque clic compte.</p>
+  <p class="doux">Tu veux m'en dire plus, en positif ou en négatif&nbsp;? Réponds simplement au mail.</p>
+  <a class="bouton" href="https://youtu.be/5CEcmduAYjA">Regarder la vidéo (12 min)&nbsp;&rarr;</a>
+  <div class="signe">Sylvain</div>
+</main>
+
+</body>
+</html>
